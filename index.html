@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday TANISHA AFRIDA PRIONTY • 02 December</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Great+Vibes&family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+[hidden] { display: none !important; }
+
+:root {
+  --bg-deep: #0b0105;
+  --gold: #e8c55a;
+  --gold-light: #fff3c4;
+  --gold-dark: #9c7210;
+  --rose-hot: #e31b54;
+  --rose-soft: #ffb8cc;
+  --cream: #fff9f3;
+  --border-gold: rgba(232, 197, 90, 0.45);
+}
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--bg-deep);
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(175, 20, 68, 0.48) 0%, transparent 55%),
+    radial-gradient(circle at 10% 45%, rgba(110, 12, 42, 0.4) 0%, transparent 50%),
+    radial-gradient(circle at 90% 85%, rgba(232, 197, 90, 0.16) 0%, transparent 50%),
+    linear-gradient(180deg, #110207 0%, #240511 50%, #0c0105 100%);
+  background-attachment: fixed;
+  color: var(--cream);
+  font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+#sideBalloonCanvas, #confettiShowerCanvas {
+  position: fixed; inset: 0; width: 100%; height: 100%;
+  pointer-events: none; z-index: 1;
+}
+#confettiShowerCanvas { z-index: 95; }
+
+/* ---------- stages ---------- */
+.stage-screen {
+  position: relative; z-index: 10; width: 100%; min-height: 100vh;
+  display: none; flex-direction: column; align-items: center; justify-content: center;
+  padding: 24px 16px;
+}
+.stage-active { display: flex !important; animation: stageFadeIn .75s cubic-bezier(.22,1,.36,1) forwards; }
+.stage-main-active { display: block !important; animation: stageFadeIn .85s cubic-bezier(.22,1,.36,1) forwards; }
+@keyframes stageFadeIn { from { opacity: 0; transform: translateY(20px) scale(.98); } to { opacity: 1; transform: none; } }
+
+/* ---------- cards & type ---------- */
+.luxury-card-3d {
+  background: linear-gradient(145deg, rgba(66,11,32,.88) 0%, rgba(22,4,11,.95) 100%);
+  backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+  border: 1.5px solid var(--border-gold);
+  border-radius: 32px;
+  box-shadow: 0 28px 65px rgba(0,0,0,.88), 0 0 42px rgba(232,197,90,.14), inset 0 1px 2px rgba(255,243,196,.28);
+  padding: 38px 24px; width: 100%; max-width: 740px; text-align: center; position: relative; overflow: hidden;
+}
+.gold-shimmer-heading {
+  font-family: 'Cormorant Garamond', 'Hind Siliguri', serif;
+  background: linear-gradient(135deg, #fff9e2 0%, #e8c55a 32%, #ffe699 65%, #b38314 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  background-size: 200% auto; animation: shimmerFlow 5s linear infinite;
+}
+@keyframes shimmerFlow { to { background-position: 200% center; } }
+.cursive-script { font-family: 'Great Vibes', cursive; }
+.name-script {
+  font-family: 'Great Vibes', cursive; font-size: clamp(54px, 14vw, 104px); line-height: 1.05;
+  background: linear-gradient(135deg, #fff9e2 0%, #e8c55a 40%, #ffd4e0 70%, #e8c55a 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  background-size: 200% auto; animation: shimmerFlow 6s linear infinite;
+  filter: drop-shadow(0 6px 22px rgba(227,27,84,.45));
+}
+.name-plate {
+  font-family: 'Cormorant Garamond', serif; font-weight: 700; color: var(--gold-light);
+  letter-spacing: clamp(2px, 1.2vw, 6px); font-size: clamp(15px, 4vw, 24px); text-transform: uppercase;
+  text-shadow: 0 0 18px rgba(232,197,90,.5);
+}
+.royal-badge {
+  display: inline-flex; align-items: center; gap: 8px; padding: 7px 20px; border-radius: 999px;
+  background: rgba(232,197,90,.15); border: 1px solid rgba(232,197,90,.55); color: var(--gold-light);
+  font-size: 12px; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; margin-bottom: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,.45);
+}
+.title-xl { font-size: clamp(30px, 6.2vw, 54px); font-weight: 700; line-height: 1.2; margin-bottom: 12px; }
+.subtitle-bn {
+  font-size: clamp(15.5px, 3.8vw, 18.5px); color: rgba(255,249,243,.92); line-height: 1.82;
+  max-width: 620px; margin: 0 auto 24px;
+}
+.gold-divider { width: 130px; height: 2px; background: linear-gradient(90deg, transparent, var(--gold), transparent); margin: 18px auto; }
+
+/* ---------- buttons ---------- */
+.btn-rose-gold {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 100%; max-width: 360px;
+  padding: 16px 28px; border-radius: 999px; border: 1.5px solid var(--gold-light);
+  background: linear-gradient(135deg, #e31b54 0%, #8a0c31 50%, #bd1445 100%); color: #fff;
+  font-family: inherit; font-size: 16px; font-weight: 700; cursor: pointer;
+  box-shadow: 0 14px 32px rgba(227,27,84,.58), 0 0 24px rgba(232,197,90,.35), inset 0 1px 2px rgba(255,255,255,.45);
+  transition: transform .22s ease, box-shadow .22s ease; user-select: none;
+}
+.btn-rose-gold:hover, .btn-rose-gold:active { transform: translateY(-3px) scale(1.02); box-shadow: 0 18px 38px rgba(227,27,84,.78), 0 0 32px rgba(232,197,90,.6); }
+.btn-champagne-glass {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; max-width: 360px;
+  padding: 13px 24px; border-radius: 999px; border: 1px solid rgba(232,197,90,.65);
+  background: rgba(232,197,90,.14); color: var(--gold-light); font-family: inherit; font-size: 14px; font-weight: 600;
+  cursor: pointer; margin-top: 12px; transition: all .2s ease; user-select: none;
+}
+.btn-champagne-glass:hover, .btn-champagne-glass:active { background: rgba(232,197,90,.28); transform: translateY(-2px); }
+.btn-sm { width: auto !important; margin: 0 !important; padding: 10px 18px !important; font-size: 13.5px !important; }
+
+/* ---------- countdown ---------- */
+.countdown-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 26px 0 26px; }
+.countdown-3d-tile {
+  background: linear-gradient(160deg, rgba(92,14,42,.92), rgba(26,4,13,.96));
+  border: 1.5px solid rgba(232,197,90,.55); border-radius: 22px; padding: 18px 8px;
+  box-shadow: 0 16px 32px rgba(0,0,0,.7), inset 0 1px 2px rgba(255,255,255,.22);
+  transform: perspective(600px) rotateX(4deg);
+}
+.cd-num { font-size: clamp(26px, 6vw, 44px); font-weight: 800; color: var(--gold-light); text-shadow: 0 0 18px rgba(232,197,90,.65); display: block; line-height: 1.1; }
+.cd-lbl { font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--rose-soft); margin-top: 6px; display: block; font-weight: 700; }
+
+/* ---------- PIN lock ---------- */
+.pin-dots-bar { display: flex; justify-content: center; gap: 14px; margin: 18px 0 22px; }
+.pin-dots-bar.shake { animation: shakeX .5s; }
+@keyframes shakeX { 0%,100% { transform: translateX(0); } 20%,60% { transform: translateX(-10px); } 40%,80% { transform: translateX(10px); } }
+.pin-dot-item { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--gold); background: transparent; transition: all .2s ease; }
+.pin-dot-item.filled { background: var(--gold-light); box-shadow: 0 0 16px var(--gold); transform: scale(1.18); }
+.keypad-3x4 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 280px; margin: 0 auto 8px; }
+.key-3d-btn {
+  height: 58px; border-radius: 18px; border: 1px solid rgba(232,197,90,.42); background: rgba(76,12,34,.82);
+  color: var(--cream); font-family: inherit; font-size: 22px; font-weight: 700; cursor: pointer;
+  box-shadow: 0 8px 18px rgba(0,0,0,.48); transition: all .15s ease;
+}
+.key-3d-btn:active, .key-3d-btn:hover { background: rgba(227,27,84,.88); border-color: var(--gold-light); transform: scale(.95); }
+.pin-msg { min-height: 24px; font-size: 14px; color: var(--rose-soft); margin: 10px 0 4px; font-weight: 600; }
+
+/* ---------- floating controls ---------- */
+.top-floating-controls { position: fixed; top: 14px; left: 14px; right: 14px; z-index: 85; display: flex; justify-content: space-between; align-items: center; pointer-events: none; gap: 10px; }
+.floating-pill {
+  pointer-events: auto; display: inline-flex; align-items: center; gap: 7px; padding: 9px 16px; border-radius: 999px;
+  background: rgba(34,5,16,.92); backdrop-filter: blur(12px); border: 1.5px solid var(--gold); color: var(--gold-light);
+  font-family: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer; box-shadow: 0 8px 24px rgba(0,0,0,.75); transition: transform .2s ease;
+}
+.floating-pill:hover { transform: scale(1.04); }
+
+.experience-container { max-width: 1080px; margin: 0 auto; padding: 68px 16px 90px; position: relative; z-index: 10; }
+.section-block { margin-bottom: 85px; }
+.section-header { text-align: center; margin-bottom: 34px; }
+
+/* ---------- setup banner ---------- */
+.setup-banner {
+  max-width: 760px; margin: 0 auto 36px; padding: 18px 20px; border-radius: 22px; text-align: center;
+  background: rgba(232,197,90,.12); border: 1.5px dashed var(--gold); color: var(--gold-light); font-size: 15px; line-height: 1.7;
+}
+.setup-banner .btn-rose-gold { margin-top: 12px; max-width: 300px; padding: 12px 20px; font-size: 14.5px; }
+
+/* ---------- hero ---------- */
+.hero-avatar {
+  width: 150px; height: 150px; margin: 0 auto 22px; border-radius: 50%; position: relative; display: flex; align-items: center; justify-content: center;
+  font-size: 62px; animation: floatEmblem 4.2s ease-in-out infinite;
+  background: conic-gradient(from 0deg, #e8c55a, #e31b54, #fff3c4, #e8c55a); padding: 4px;
+  box-shadow: 0 18px 40px rgba(227,27,84,.55), 0 0 40px rgba(232,197,90,.5);
+}
+.hero-avatar-inner { width: 100%; height: 100%; border-radius: 50%; overflow: hidden; background: radial-gradient(circle at 30% 30%, #ff809f, #bd1445 65%, #4a0519); display: flex; align-items: center; justify-content: center; }
+.hero-avatar-inner img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; display: block; }
+@keyframes floatEmblem { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-12px) rotate(2deg); } }
+.age-chip {
+  display: inline-block; margin-top: 4px; padding: 10px 26px; border-radius: 999px; font-weight: 800; font-size: 18px; color: #3b0818;
+  background: linear-gradient(135deg, #fff3c4, #e8c55a 55%, #b38314); box-shadow: 0 10px 26px rgba(232,197,90,.4);
+}
+
+/* ---------- age ticker ---------- */
+.age-ticker-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; max-width: 640px; margin: 22px auto 0; }
+.age-tile { background: rgba(232,197,90,.1); border: 1px solid rgba(232,197,90,.4); border-radius: 18px; padding: 14px 6px; }
+.age-tile b { display: block; font-size: clamp(20px, 5vw, 30px); color: var(--gold-light); }
+.age-tile span { font-size: 12px; color: var(--rose-soft); font-weight: 600; }
+
+/* ---------- photo frame (shows the WHOLE photo, never cropped) ---------- */
+.pframe { position: absolute; inset: 0; overflow: hidden; background: #17030a; }
+.pbg { position: absolute; inset: -24px; background-size: cover; background-position: center; filter: blur(22px) brightness(.55); }
+.pframe img { position: relative; width: 100%; height: 100%; object-fit: contain; display: block; }
+.pholder {
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+  background: repeating-linear-gradient(45deg, rgba(232,197,90,.06), rgba(232,197,90,.06) 10px, rgba(232,197,90,.02) 10px, rgba(232,197,90,.02) 20px);
+  color: var(--gold-light); font-size: 13.5px; font-weight: 600; cursor: pointer; text-align: center; padding: 10px;
+}
+.pholder .ph-ic { font-size: 36px; }
+
+/* ---------- 3D reel ---------- */
+.reel-stage { position: relative; height: 430px; perspective: 1500px; overflow: hidden; touch-action: pan-y; user-select: none; }
+.reel-item {
+  position: absolute; top: 18px; left: 50%; width: 250px; height: 370px; margin-left: -125px; border-radius: 22px; overflow: hidden;
+  border: 1.5px solid rgba(232,197,90,.6); box-shadow: 0 24px 50px rgba(0,0,0,.8); background: #17030a;
+  transition: transform .75s cubic-bezier(.22,1,.36,1), opacity .6s, filter .6s; cursor: pointer;
+}
+.reel-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 34px 12px 12px; background: linear-gradient(transparent, rgba(10,1,5,.93)); font-size: 13.5px; font-weight: 700; color: var(--gold-light); text-align: center; z-index: 3; }
+.reel-controls { display: flex; justify-content: center; align-items: center; gap: 16px; margin-top: 6px; }
+.reel-controls span { color: var(--gold-light); font-weight: 700; min-width: 56px; text-align: center; }
+
+/* ---------- flip polaroids ---------- */
+.polaroid-4-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(235px, 1fr)); gap: 24px; }
+.polaroid-flip-3d { height: 400px; perspective: 1300px; cursor: pointer; }
+.polaroid-flip-inner { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; transition: transform .85s cubic-bezier(.34,1.56,.64,1); border-radius: 24px; }
+.polaroid-flip-3d.flipped .polaroid-flip-inner { transform: rotateY(180deg); }
+.polaroid-side { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 24px; overflow: hidden; border: 1.5px solid rgba(232,197,90,.5); box-shadow: 0 22px 45px rgba(0,0,0,.78); }
+.polaroid-front { background: linear-gradient(180deg, #320818 0%, #16030a 100%); padding: 12px 12px 16px; display: flex; flex-direction: column; justify-content: space-between; }
+.polaroid-img-holder { width: 100%; height: 290px; border-radius: 16px; overflow: hidden; position: relative; border: 1px solid rgba(232,197,90,.32); }
+.flip-hint-tag { position: absolute; bottom: 10px; right: 10px; z-index: 4; background: rgba(16,2,8,.84); border: 1px solid var(--gold); color: var(--gold-light); font-size: 11px; padding: 4px 11px; border-radius: 99px; font-weight: 600; }
+.polaroid-back { background: linear-gradient(145deg, #4b0a23, #1b030c); transform: rotateY(180deg); padding: 26px 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+
+/* ---------- poem / letter / jar ---------- */
+.poem-text { font-family: 'Tiro Bangla', 'Hind Siliguri', serif; font-size: clamp(17px, 4.2vw, 22px); line-height: 2.2; color: var(--cream); }
+.envelope-3d-card { max-width: 620px; margin: 0 auto; background: linear-gradient(160deg, #520e27, #240510); border: 2px solid var(--gold); border-radius: 30px; padding: 42px 24px; text-align: center; box-shadow: 0 28px 60px rgba(0,0,0,.88); cursor: pointer; transition: transform .3s ease; }
+.envelope-3d-card:hover { transform: translateY(-5px); }
+.golden-wax-seal { width: 86px; height: 86px; border-radius: 50%; margin: 0 auto 18px; background: radial-gradient(circle at 30% 30%, #ffeb99, #d4af37 60%, #785604); border: 3px solid #fff4c7; display: flex; align-items: center; justify-content: center; font-size: 38px; box-shadow: 0 12px 28px rgba(232,197,90,.55); animation: pulseWax 2.4s infinite ease-in-out; }
+@keyframes pulseWax { 0%,100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(232,197,90,.65); } 50% { transform: scale(1.07); box-shadow: 0 0 0 18px rgba(232,197,90,0); } }
+.royal-parchment-letter { max-width: 700px; margin: 0 auto; background: linear-gradient(180deg, #fffaf2 0%, #f7ebd9 100%); color: #2c0814; border: 3px solid var(--gold); border-radius: 28px; padding: 36px 28px; box-shadow: 0 30px 70px rgba(0,0,0,.92); }
+.typewriter-body { font-family: 'Tiro Bangla', 'Hind Siliguri', serif; font-size: 17.5px; line-height: 2.05; white-space: pre-line; color: #2e0915; min-height: 250px; margin: 20px 0; }
+
+.jar-wrap { max-width: 640px; margin: 0 auto; text-align: center; }
+.jar-emoji { font-size: 76px; display: inline-block; animation: floatEmblem 3.6s ease-in-out infinite; filter: drop-shadow(0 12px 22px rgba(232,197,90,.45)); }
+.jar-pop { margin: 22px auto 22px; padding: 24px 22px; border-radius: 22px; background: rgba(227,27,84,.22); border: 1.5px solid var(--gold-light); font-family: 'Tiro Bangla', 'Hind Siliguri', serif; font-size: 19px; line-height: 1.9; animation: popIn .5s cubic-bezier(.34,1.56,.64,1); }
+@keyframes popIn { from { opacity: 0; transform: scale(.8) translateY(14px); } to { opacity: 1; transform: none; } }
+
+/* ---------- cake ---------- */
+.cake-3d-wrapper { height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; margin: 20px auto 30px; position: relative; user-select: none; }
+.cake-age { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 20px; color: #3b0818; padding: 3px 18px; border-radius: 999px; background: linear-gradient(135deg, #fff3c4, #e8c55a); margin-bottom: 6px; box-shadow: 0 6px 16px rgba(232,197,90,.4); }
+.candle-pillar { width: 20px; height: 58px; background: repeating-linear-gradient(45deg, #fff8e7, #fff8e7 8px, #e31b54 8px, #e31b54 16px); border-radius: 6px 6px 2px 2px; border: 1.5px solid var(--gold); position: relative; z-index: 5; }
+.flame-3d-light { width: 26px; height: 40px; background: radial-gradient(ellipse at bottom, #fff 15%, #ffea79 45%, #ff6b00 85%, transparent 100%); border-radius: 50% 50% 35% 35%; margin-bottom: -4px; cursor: pointer; box-shadow: 0 0 30px #ffae00, 0 0 60px #ff5500; animation: flickerFlame 1.3s infinite ease-in-out; position: relative; z-index: 6; }
+@keyframes flickerFlame { 0%,100% { transform: scale(1) rotate(-2deg); } 50% { transform: scale(1.09,.93) rotate(2deg); } }
+.cake-top-layer { width: 175px; height: 64px; background: linear-gradient(90deg, #5e0d24, #bd1445 50%, #5e0d24); border-radius: 16px 16px 4px 4px; border-top: 4px solid var(--gold-light); box-shadow: inset 0 -10px 20px rgba(0,0,0,.5); position: relative; z-index: 4; }
+.cake-bottom-layer { width: 250px; height: 86px; background: linear-gradient(90deg, #3d0818, #8a0c31 50%, #3d0818); border-radius: 18px 18px 8px 8px; border-top: 5px solid var(--gold); display: flex; align-items: center; justify-content: center; color: var(--gold-light); font-weight: 800; font-size: 15px; letter-spacing: .6px; box-shadow: 0 16px 32px rgba(0,0,0,.78); position: relative; z-index: 3; }
+.cake-platter { width: 282px; height: 15px; background: linear-gradient(90deg, #8a6508, #fff1b8, #8a6508); border-radius: 99px; box-shadow: 0 12px 28px rgba(0,0,0,.9); }
+
+/* ---------- gallery ---------- */
+.filter-tabs-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 28px; }
+.filter-tab { padding: 10px 20px; border-radius: 999px; border: 1px solid rgba(232,197,90,.48); background: rgba(45,8,22,.78); color: var(--cream); font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: all .2s ease; }
+.filter-tab.active, .filter-tab:hover { background: linear-gradient(135deg, #e31b54, #8a0c31); border-color: var(--gold-light); color: #fff; box-shadow: 0 6px 18px rgba(227,27,84,.5); }
+.gallery-10-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); gap: 22px; }
+.gallery-photo-card { background: linear-gradient(180deg, rgba(48,9,23,.94), rgba(22,4,11,.98)); border: 1.5px solid rgba(232,197,90,.42); border-radius: 22px; padding: 11px 11px 16px; cursor: pointer; box-shadow: 0 16px 35px rgba(0,0,0,.75); transition: transform .32s ease, border-color .32s ease, box-shadow .32s ease; }
+.gallery-photo-card:hover { transform: translateY(-7px); border-color: var(--gold-light); box-shadow: 0 22px 45px rgba(0,0,0,.88), 0 0 25px rgba(232,197,90,.28); }
+.gallery-img-frame { width: 100%; height: 300px; border-radius: 15px; overflow: hidden; position: relative; border: 1px solid rgba(232,197,90,.28); }
+.photo-badge-num { position: absolute; top: 10px; left: 10px; padding: 4px 11px; border-radius: 99px; background: rgba(14,2,7,.82); border: 1px solid rgba(232,197,90,.6); color: var(--gold-light); font-size: 11px; font-weight: 700; z-index: 4; }
+.photo-caption-area { padding: 13px 8px 2px; text-align: center; }
+.photo-caption-title { font-size: 15.5px; font-weight: 700; color: var(--gold-light); margin-bottom: 4px; }
+.photo-caption-sub { font-size: 13px; color: rgba(255,249,243,.84); line-height: 1.5; }
+
+/* ---------- finale ---------- */
+.finale-banner-3d { background: radial-gradient(circle at 50% 20%, rgba(227,27,84,.34), transparent 65%), linear-gradient(145deg, rgba(74,11,36,.94) 0%, rgba(24,4,12,.98) 100%); border: 2px solid var(--gold-light); border-radius: 38px; padding: 58px 24px; text-align: center; box-shadow: 0 30px 80px rgba(0,0,0,.92), 0 0 55px rgba(227,27,84,.3), inset 0 0 30px rgba(232,197,90,.16); position: relative; overflow: hidden; }
+.finale-giant-text { font-size: clamp(34px, 8vw, 70px); font-weight: 900; letter-spacing: 1.5px; line-height: 1.2; margin: 14px 0 6px; background: linear-gradient(135deg, #fff8db 0%, #ff85a2 35%, #e8c55a 70%, #fff 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; background-size: 200% auto; animation: shimmerFlow 4s linear infinite; filter: drop-shadow(0 8px 28px rgba(227,27,84,.55)); }
+
+/* ---------- modals ---------- */
+#lightboxModal { position: fixed; inset: 0; background: rgba(8,1,4,.95); backdrop-filter: blur(15px); z-index: 100; display: none; flex-direction: column; align-items: center; justify-content: center; padding: 20px; }
+#lightboxModal.open { display: flex; }
+.lightbox-img-box { max-width: 92vw; max-height: 66vh; border-radius: 20px; border: 2px solid var(--gold); overflow: hidden; background: #140208; box-shadow: 0 25px 65px rgba(0,0,0,.95); display: flex; align-items: center; justify-content: center; }
+.lightbox-img-box img { max-width: 90vw; max-height: 64vh; object-fit: contain; display: block; }
+#photoVaultModal { position: fixed; inset: 0; background: rgba(9,1,5,.93); backdrop-filter: blur(14px); z-index: 110; display: none; align-items: center; justify-content: center; padding: 18px; overflow-y: auto; }
+#photoVaultModal.open { display: flex; }
+.vault-thumbs { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin: 14px 0 16px; }
+.vault-thumb { aspect-ratio: 1; border-radius: 12px; border: 1px solid rgba(232,197,90,.5); background: rgba(232,197,90,.08); overflow: hidden; position: relative; display: flex; align-items: center; justify-content: center; font-weight: 700; color: var(--gold-light); font-size: 15px; cursor: pointer; }
+.vault-thumb img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
+.vault-thumb.ok::after { content: "✓"; position: absolute; right: 4px; bottom: 3px; z-index: 2; background: #1f9d55; color: #fff; width: 16px; height: 16px; border-radius: 50%; font-size: 11px; line-height: 16px; }
+.toast { position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%) translateY(30px); opacity: 0; z-index: 130; background: rgba(34,5,16,.96); color: var(--gold-light); border: 1.5px solid var(--gold); border-radius: 999px; padding: 11px 22px; font-size: 14px; font-weight: 600; transition: all .35s; pointer-events: none; max-width: 92vw; text-align: center; }
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+@media (max-width: 520px) {
+  .countdown-grid-4, .age-ticker-grid { gap: 8px; }
+  .luxury-card-3d { padding: 28px 16px; }
+  .reel-stage { height: 400px; }
+  .reel-item { width: 220px; height: 340px; margin-left: -110px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+</style>
+</head>
+<body>
+
+<canvas id="sideBalloonCanvas"></canvas>
+<canvas id="confettiShowerCanvas"></canvas>
+<input type="file" id="slotFileInput" accept="image/*" hidden>
+<div id="toast" class="toast" role="status"></div>
+
+<!-- ============ STAGE 1: COUNTDOWN ============ -->
+<section id="stage1Countdown" class="stage-screen stage-active">
+  <div class="luxury-card-3d">
+    <div class="royal-badge">✨ 02 December 2007 • Birthday Countdown ✨</div>
+    <p style="color: var(--rose-soft); font-weight: 600; margin-bottom: 4px;">একটি বিশেষ সারপ্রাইজ — শুধু তোমার জন্য</p>
+    <div class="name-script js-first">Tanisha</div>
+    <div class="name-plate js-full" style="margin: 6px 0 14px;">TANISHA AFRIDA PRIONTY</div>
+    <div id="todayBanner" hidden class="royal-badge" style="margin-bottom: 14px; font-size: 14px;">🎉 আজই তোমার জন্মদিন! 🎉</div>
+    <p class="subtitle-bn">
+      ২ ডিসেম্বর—আমার প্রিয় <strong>বউ জান <span class="js-bn">তানিশা</span></strong>-র জন্মদিন! প্রতিটি সেকেন্ড গুনছি শুধু তোমার এই বিশেষ দিনটিকে ভালোবাসায় রাঙিয়ে দেওয়ার জন্য।
+    </p>
+    <div class="countdown-grid-4">
+      <div class="countdown-3d-tile"><span id="cdDays" class="cd-num">00</span><span class="cd-lbl">Days</span></div>
+      <div class="countdown-3d-tile"><span id="cdHours" class="cd-num">00</span><span class="cd-lbl">Hours</span></div>
+      <div class="countdown-3d-tile"><span id="cdMins" class="cd-num">00</span><span class="cd-lbl">Minutes</span></div>
+      <div class="countdown-3d-tile"><span id="cdSecs" class="cd-num">00</span><span class="cd-lbl">Seconds</span></div>
+    </div>
+    <p id="cdFootnote" style="font-size: 13.5px; color: var(--gold-light); margin-bottom: 22px; font-weight: 600;"></p>
+    <button type="button" class="btn-rose-gold" onclick="goToStage2Lock()">✨ সারপ্রাইজ খোলো ✨</button>
+  </div>
+</section>
+
+<!-- ============ STAGE 2: LOVE LOCK ============ -->
+<section id="stage2Lock" class="stage-screen">
+  <div class="luxury-card-3d" style="max-width: 460px;">
+    <div class="royal-badge">🔐 Love Lock</div>
+    <h2 class="title-xl gold-shimmer-heading" style="font-size: 34px;">ভালোবাসা দিয়ে খোলো 💖</h2>
+    <p class="subtitle-bn" style="margin-bottom: 8px;">
+      <span class="js-bn">তানিশা</span>, সারপ্রাইজ খুলতে ৪ ডিজিটের পিন দাও।<br>
+      <span style="color: var(--gold-light); font-weight: 700;">হিন্ট: তোমার জন্মদিন — দিন + মাস (০২১২) 🎂</span>
+    </p>
+    <div class="pin-dots-bar" id="pinDots">
+      <div class="pin-dot-item"></div><div class="pin-dot-item"></div><div class="pin-dot-item"></div><div class="pin-dot-item"></div>
+    </div>
+    <div class="pin-msg" id="pinMsg"></div>
+    <div class="keypad-3x4">
+      <button type="button" class="key-3d-btn" onclick="pressPinDigit('1')">1</button>
+      <button type="button" class="key-3d-btn" onclick="pressPinDigit('2')">2</button>
+      <button type="button" class="key-3d-btn" onclick="pressPinDigit('3')">3</button>
+      <button type="button" class="key-3d-btn" onclick="pressPinDigit('4')">4</button>
+      <button type="button" class="key-3d-btn" onclick="pressPinDigit('5')">5</button>
+      <button type="button" class="key-3d-btn" onclick="pressPinDigit('6')">6</button>
+      <button type="button" class="key-3d-btn" onclick="pressPinDigit('7')">7</button>
+      <button type="button" class="key-3d-btn" onclick="pressPinDigit('8')">8</button>
+      <button type="button" class="key-3d-btn" onclick="pressPinDigit('9')">9</button>
+      <button type="button" class="key-3d-btn" style="font-size: 14px;" onclick="clearPinDigits()">Clear</button>
+      <button type="button" class="key-3d-btn" onclick="pressPinDigit('0')">0</button>
+      <button type="button" class="key-3d-btn" onclick="backPinDigit()">⌫</button>
+    </div>
+    <button type="button" class="btn-champagne-glass" onclick="goToStage1()">← ফিরে যাও</button>
+  </div>
+</section>
+
+<!-- ============ STAGE 3: MAIN ============ -->
+<div id="stage3Main" class="stage-screen">
+  <div class="top-floating-controls">
+    <button type="button" id="openVaultBtn" class="floating-pill" hidden onclick="openPhotoVaultModal()"><span>📸</span><span>ছবি যোগ ও ফাইল সেভ</span></button>
+    <button type="button" class="floating-pill" style="margin-left:auto;" onclick="toggleMelody()"><span id="musicIcon">🎵</span><span id="musicLabel">Melody On</span></button>
+  </div>
+
+  <div class="experience-container">
+
+    <div id="setupBanner" class="setup-banner" hidden>
+      📸 <strong>ছবিগুলো এখনো যোগ করা হয়নি।</strong><br>
+      একবার গ্যালারি থেকে ছবি সিলেক্ট করলেই সব জায়গায় সুন্দর করে বসে যাবে।
+      <br><button type="button" class="btn-rose-gold" onclick="openPhotoVaultModal()">📂 ছবি যোগ করো</button>
+    </div>
+
+    <!-- HERO -->
+    <div class="luxury-card-3d section-block" style="max-width: 100%; padding: 50px 22px;">
+      <div id="heroAvatar" class="hero-avatar"><div class="hero-avatar-inner">🥰</div></div>
+      <div class="royal-badge">✨ 02 December 2007 • Queen of My World ✨</div>
+      <h1 class="title-xl gold-shimmer-heading" style="font-size: clamp(34px, 8vw, 62px); margin-bottom: 0;">Happy Birthday</h1>
+      <div class="name-script js-first">Tanisha</div>
+      <div class="name-plate js-full" style="margin: 6px 0 14px;">TANISHA AFRIDA PRIONTY</div>
+      <p class="cursive-script" style="font-size: clamp(26px, 5vw, 38px); color: var(--rose-soft); margin-bottom: 10px;">
+        শুভ জন্মদিন, আমার কলিজার টুকরো বউ জান ❤️
+      </p>
+      <div class="age-chip">🎂 <span class="js-agebn"></span>তম জন্মদিন 🎂</div>
+      <div class="gold-divider"></div>
+      <p class="subtitle-bn" style="max-width: 700px; font-size: 17.5px; margin-bottom: 0;">
+        ২ ডিসেম্বর আমার জীবনের সবচেয়ে পবিত্র আর আনন্দের দিন, কারণ এই দিনে আমার পৃথিবী আলো করে তোমার জন্ম হয়েছিল। তোমার ওই মায়াবী চোখ, নিষ্পাপ হাসি আর আদরমাখা ভালোবাসা ছাড়া আমার এক মুহূর্তও চলে না। জন্মদিনের এই বিশেষ ক্ষণে আমার হৃদয়ের সবটুকু ভালোবাসা শুধু তোমার জন্য, আমার প্রিয় <strong class="js-bn">তানিশা</strong>!
+      </p>
+    </div>
+
+    <!-- AGE TICKER -->
+    <div class="luxury-card-3d section-block" style="max-width: 800px; margin-left: auto; margin-right: auto;">
+      <div class="royal-badge">⏳ তোমার পৃথিবীতে আসার গল্প</div>
+      <h2 class="title-xl gold-shimmer-heading" style="font-size: clamp(26px, 5vw, 40px);">এই মুহূর্তে তোমার বয়স</h2>
+      <div class="age-ticker-grid">
+        <div class="age-tile"><b id="ageY">0</b><span>বছর</span></div>
+        <div class="age-tile"><b id="ageM">0</b><span>মাস</span></div>
+        <div class="age-tile"><b id="ageD">0</b><span>দিন</span></div>
+        <div class="age-tile"><b id="ageH">0</b><span>মোট ঘণ্টা</span></div>
+      </div>
+      <p style="margin-top: 18px; color: var(--rose-soft); font-size: 14.5px; line-height: 1.7;">প্রতিটি ঘণ্টাই আমার কাছে একটা উপহার, যেখানে তুমি আছো। 💖</p>
+    </div>
+
+    <!-- 3D REEL -->
+    <div class="section-block">
+      <div class="section-header">
+        <div class="royal-badge">🎞️ 3D Memory Reel</div>
+        <h2 class="title-xl gold-shimmer-heading">আমাদের স্মৃতির রিল</h2>
+        <p class="subtitle-bn">আঙুল দিয়ে সোয়াইপ করো, অথবা তীর চেপে ছবিগুলো ঘুরিয়ে দেখো। মাঝের ছবিতে ট্যাপ করলে বড় করে দেখতে পাবে।</p>
+      </div>
+      <div id="reelStage" class="reel-stage"></div>
+      <div class="reel-controls">
+        <button type="button" class="btn-champagne-glass btn-sm" onclick="reelStep(-1)">←</button>
+        <span id="reelCount">0 / 0</span>
+        <button type="button" class="btn-champagne-glass btn-sm" onclick="reelStep(1)">→</button>
+      </div>
+    </div>
+
+    <!-- FLIP POLAROIDS -->
+    <div class="section-block">
+      <div class="section-header">
+        <div class="royal-badge">💖 3D Flip Polaroids</div>
+        <h2 class="title-xl gold-shimmer-heading">সেরা ৪টি মুহূর্ত</h2>
+        <p class="subtitle-bn">ছবিতে ট্যাপ করলে ঘুরে যাবে, আর পেছনে ভেসে উঠবে তোমার জন্য লেখা আমার গোপন কথা!</p>
+      </div>
+      <div id="featuredPolaroidsContainer" class="polaroid-4-grid"></div>
+    </div>
+
+    <!-- POEM -->
+    <div class="luxury-card-3d section-block" style="max-width: 800px; margin-left: auto; margin-right: auto;">
+      <div class="royal-badge">📜 তোমার জন্য একটি কবিতা</div>
+      <h3 class="title-xl gold-shimmer-heading" style="font-size: 32px;">আমার <span class="js-bn">তানিশা</span>র জন্মদিনে</h3>
+      <div class="gold-divider"></div>
+      <p class="poem-text">
+        “ডিসেম্বরের দুই তারিখে নামল খুশির চাঁদ,<br>
+        তোমার হাসির মায়ায় কাটে আমার সকল বিষাদ।<br>
+        হাজার তারার ভিড়ে তুমি আমার একটিই আসমান,<br>
+        জন্মদিনে অনেক ভালোবাসি তোমায়, আমার প্রিয় বউ জান!”
+      </p>
+      <div class="gold-divider"></div>
+      <p style="color: var(--gold-light); font-size: 18px; font-weight: 700;">— চিরকাল শুধু তোমারই 🥰</p>
+    </div>
+
+    <!-- LOVE LETTER -->
+    <div class="section-block">
+      <div class="section-header">
+        <div class="royal-badge">💌 Royal Love Letter</div>
+        <h2 class="title-xl gold-shimmer-heading"><span class="js-bn">তানিশা</span>র কাছে লেখা চিঠি</h2>
+        <p class="subtitle-bn">সোনালী মোমের সিলে ট্যাপ করো, খামটি খুলে বেরিয়ে আসবে শুধু তোমার জন্য লেখা চিঠি।</p>
+      </div>
+      <div id="waxEnvelopeBox" class="envelope-3d-card" onclick="openLoveLetter()">
+        <div class="golden-wax-seal">💌</div>
+        <h3 class="gold-shimmer-heading" style="font-size: 30px; margin-bottom: 8px;">To My Dearest <span class="js-first">Tanisha</span> 🥰</h3>
+        <p style="color: var(--rose-soft); font-size: 15.5px; margin-bottom: 24px;">হৃদয়ের গভীর থেকে লেখা ভালোবাসার চিঠি</p>
+        <span class="btn-rose-gold" style="max-width: 280px;">✨ চিঠিটি খুলতে ট্যাপ করো</span>
+      </div>
+      <div id="parchmentLetterBox" class="royal-parchment-letter" hidden>
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid rgba(156,114,16,.4); padding-bottom: 14px;">
+          <h3 style="font-size: 24px; color: #8a0c31; font-weight: 800;">প্রিয় <span class="js-bn">তানিশা</span> (বউ জান) 🥰,</h3>
+          <span style="font-size: 26px;">🌹</span>
+        </div>
+        <div id="typewriterTextOutput" class="typewriter-body"></div>
+        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1.5px solid rgba(156,114,16,.4); padding-top: 16px; flex-wrap: wrap; gap: 12px;">
+          <button type="button" id="instantLetterBtn" onclick="showFullLetterNow()" style="background: none; border: none; color: #8a0c31; text-decoration: underline; font-family: inherit; font-weight: 700; font-size: 14px; cursor: pointer;">সম্পূর্ণ চিঠিটি একসাথে দেখো →</button>
+          <strong style="font-size: 19px; color: #8a0c31;">— I LOVE YOU <span class="js-first-up">TANISHA</span> 🥰❤️</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- WISH JAR -->
+    <div class="luxury-card-3d section-block" style="max-width: 800px; margin-left: auto; margin-right: auto;">
+      <div class="royal-badge">🫙 Wish Jar</div>
+      <h2 class="title-xl gold-shimmer-heading" style="font-size: clamp(26px, 5vw, 40px);">শুভেচ্ছার জার</h2>
+      <p class="subtitle-bn" style="margin-bottom: 8px;">জারের ভেতরে লুকানো আছে আমার মনের ১২টি ছোট্ট ইচ্ছে। বোতামে ট্যাপ করে একটা একটা করে তুলে আনো।</p>
+      <div class="jar-wrap">
+        <div class="jar-emoji">🫙✨</div>
+        <div id="jarPop" class="jar-pop" hidden></div>
+        <button type="button" class="btn-rose-gold" onclick="pullWish()">💌 একটি উইশ তুলে আনো</button>
+        <p id="jarCount" style="margin-top: 12px; font-size: 13px; color: var(--gold-light);"></p>
+      </div>
+    </div>
+
+    <!-- CAKE -->
+    <div class="luxury-card-3d section-block" style="max-width: 800px; margin-left: auto; margin-right: auto;">
+      <div class="royal-badge">🎂 Make A Wish</div>
+      <h2 class="title-xl gold-shimmer-heading">মোমবাতি নিভিয়ে উইশ করো</h2>
+      <p class="subtitle-bn">চোখ বন্ধ করে মনের সবচেয়ে সুন্দর ইচ্ছেটি বলো, তারপর মোমবাতির আলোয় বা নিচের বাটনে ট্যাপ করে ফুঁ দাও!</p>
+      <div class="cake-3d-wrapper">
+        <div class="cake-age"><span class="js-agebn"></span></div>
+        <div id="candleFlameNode" class="flame-3d-light" onclick="blowCandleNow()" title="Blow the Candle"></div>
+        <div id="candleSmokeNode" hidden style="font-size: 28px; margin-bottom: 6px;">💨✨💖</div>
+        <div class="candle-pillar"></div>
+        <div class="cake-top-layer"></div>
+        <div class="cake-bottom-layer">🎂 Happy Birthday <span class="js-first" style="margin-left: 6px;">Tanisha</span> 🎂</div>
+        <div class="cake-platter"></div>
+      </div>
+      <button type="button" id="blowCandleButton" class="btn-rose-gold" onclick="blowCandleNow()">💨 ফুঁ দাও ✨</button>
+      <div id="wishBlessingBanner" hidden style="margin-top: 28px; padding: 26px; border-radius: 24px; background: rgba(227,27,84,.26); border: 1.5px solid var(--gold-light);">
+        <div style="font-size: 36px; margin-bottom: 10px;">🎉🎂🥰💖</div>
+        <h3 class="gold-shimmer-heading" style="font-size: 30px; margin-bottom: 10px;">Happy Birthday <span class="js-first">Tanisha</span>! 🎂💖</h3>
+        <p style="font-size: 16.5px; line-height: 1.85; color: var(--cream);">
+          মহান আল্লাহর কাছে প্রার্থনা করি, আমার বউ জানের মুখের এই মায়াবী হাসি যেন সারাজীবন অটুট থাকে। তোমার প্রতিটি স্বপ্ন পূরণ হোক এবং আমাদের ভালোবাসা চিরকাল অক্ষয় থাকুক!
+        </p>
+      </div>
+    </div>
+
+    <!-- GALLERY -->
+    <div class="section-block" id="memoriesSection">
+      <div class="section-header">
+        <div class="royal-badge">🖼️ Our 12 Precious Memories</div>
+        <h2 class="title-xl gold-shimmer-heading"><span class="js-bn">তানিশা</span>র ১২টি অপরূপ মুহূর্ত</h2>
+        <p class="subtitle-bn">যেকোনো ছবিতে ট্যাপ করলে পুরো স্ক্রিনে দেখতে পাবে। ছবি পুরোটাই দেখা যায়, কোনো অংশ কাটা পড়ে না।</p>
+        <div class="filter-tabs-bar">
+          <button type="button" class="filter-tab active" onclick="filterMemories('all', this)">✨ সবগুলো</button>
+          <button type="button" class="filter-tab" onclick="filterMemories('couple', this)">💑 আমাদের দুজনের</button>
+          <button type="button" class="filter-tab" onclick="filterMemories('hands', this)">🤝 হাতে হাত</button>
+          <button type="button" class="filter-tab" onclick="filterMemories('solo', this)">👸 আমার রানী</button>
+        </div>
+      </div>
+      <div id="all10MemoriesGrid" class="gallery-10-grid"></div>
+    </div>
+
+    <!-- FINALE -->
+    <div class="finale-banner-3d">
+      <div class="royal-badge">💖 Forever &amp; Always Together 💖</div>
+      <p style="font-size: 18px; color: var(--rose-soft); font-weight: 600;">আজ, কাল এবং জীবনের শেষ দিনটি পর্যন্ত...</p>
+      <h2 class="finale-giant-text">I LOVE YOU 🥰</h2>
+      <div class="name-script js-first" style="margin-bottom: 4px;">Tanisha</div>
+      <div class="name-plate js-full" style="margin-bottom: 22px;">TANISHA AFRIDA PRIONTY</div>
+      <p class="subtitle-bn" style="max-width: 620px; margin-bottom: 28px;">
+        তুমি আমার জীবনের সবচেয়ে বড় পাওয়া, আমার সুখের ঠিকানা। শুভ জন্মদিন আমার প্রিয় বউ জান! এভাবেই সারাজীবন আমার বুকের ভেতর রানী হয়ে থেকো। ❤️✨
+      </p>
+      <button type="button" class="btn-rose-gold" onclick="burstConfettiAndHearts(130, true)">💖 ট্যাপ করো, ভালোবাসা ছড়িয়ে দাও 💖</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ LIGHTBOX ============ -->
+<div id="lightboxModal" onclick="closeLightboxModal(event)">
+  <div class="lightbox-img-box"><img id="lightboxImageNode" src="" alt=""></div>
+  <h4 id="lightboxTitleNode" style="color: var(--gold-light); font-size: 20px; margin-top: 16px; text-align: center;"></h4>
+  <p id="lightboxNoteNode" style="color: var(--cream); font-size: 14.5px; margin-top: 4px; text-align: center; max-width: 540px; line-height: 1.7;"></p>
+  <div style="display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; justify-content: center;">
+    <button type="button" class="btn-champagne-glass btn-sm" onclick="stepLightbox(-1, event)">← আগের</button>
+    <button type="button" id="lbRotL" hidden class="btn-champagne-glass btn-sm" onclick="rotateCurrent(-90, event)">↺ বামে ঘোরাও</button>
+    <button type="button" id="lbRotR" hidden class="btn-champagne-glass btn-sm" onclick="rotateCurrent(90, event)">↻ ডানে ঘোরাও</button>
+    <button type="button" id="lbReplace" hidden class="btn-champagne-glass btn-sm" onclick="replaceCurrent(event)">🖼️ ছবি বদলাও</button>
+    <button type="button" class="btn-champagne-glass btn-sm" onclick="stepLightbox(1, event)">পরের →</button>
+  </div>
+  <button type="button" class="btn-rose-gold btn-sm" style="margin-top: 14px !important;" onclick="closeLightboxModal(event, true)">✕ বন্ধ করো</button>
+</div>
+
+<!-- ============ PHOTO VAULT ============ -->
+<div id="photoVaultModal">
+  <div class="luxury-card-3d" style="max-width: 560px; padding: 30px 20px;">
+    <div class="royal-badge">📸 ছবি যোগ ও সেভ</div>
+    <h3 class="title-xl gold-shimmer-heading" style="font-size: 27px;">গ্যালারি থেকে ছবি সিলেক্ট করো ✨</h3>
+    <p class="subtitle-bn" style="font-size: 14.5px; margin-bottom: 10px;">
+      <b>১.</b> নিচের বাটনে ট্যাপ করে একসাথে ১২টি ছবি সিলেক্ট করো।<br>
+      <b>২.</b> কোনো ছবি ভুল জায়গায় বা কাত হয়ে থাকলে, সেটাতে ট্যাপ করে বদলাও বা ঘোরাও।<br>
+      <b>৩.</b> শেষে <b>Download</b> করলে ছবিসহ একটি রেডি ফাইল পাবে, ওটাই পাঠাও।
+    </p>
+    <label class="btn-rose-gold" style="cursor: pointer;">
+      📂 ছবি সিলেক্ট করো (একসাথে ১২টি)
+      <input type="file" id="galleryFilesInput" accept="image/*" multiple hidden onchange="handleFiles(this.files); this.value='';">
+    </label>
+    <p id="vaultStatusMsg" style="font-size: 14px; color: var(--gold-light); margin-top: 14px; font-weight: 600;">০/১২টি ছবি যোগ হয়েছে</p>
+    <div id="vaultThumbs" class="vault-thumbs"></div>
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+      <button type="button" class="btn-champagne-glass" style="margin-top: 0; background: rgba(232,197,90,.25);" onclick="downloadFinalWebsite()">📥 Download Final Website (ছবিসহ)</button>
+      <button type="button" class="btn-champagne-glass" style="max-width: 200px;" onclick="closePhotoVaultModal()">✕ বন্ধ করো</button>
+    </div>
+  </div>
+</div>
+
+<script id="embeddedPhotos">window.__PHOTO_FILES__ = {"1": "photos/1.jpg", "2": "photos/2.jpg", "3": "photos/3.jpg", "4": "photos/4.jpg", "5": "photos/5.jpg", "6": "photos/6.jpg", "7": "photos/7.jpg", "8": "photos/8.jpg", "9": "photos/9.jpg", "10": "photos/10.jpg", "11": "photos/11.jpg", "12": "photos/12.jpg"};</script>
+
+<script>
+/* =====================================================================
+   SETTINGS (change here if anything needs to be edited)
+   ===================================================================== */
+const CONFIG = {
+  fullName: "TANISHA AFRIDA PRIONTY",
+  firstName: "Tanisha",
+  firstNameBn: "তানিশা",
+  dob: { y: 2007, m: 12, d: 2 },
+  pin: "0212"
+};
+
+const $ = (id) => document.getElementById(id);
+const EDIT = /edit/i.test(location.hash);
+const BN = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+const toBn = (n) => String(n).replace(/\d/g, (d) => BN[d]);
+
+/* =====================================================================
+   MEMORIES (10 slots; file names are used to match the right photo)
+   ===================================================================== */
+const MEM = [
+  { id: 1, fileName: "", category: "couple", featured: false,
+    title: "মুখোশের আড়ালে আমরা দুই সুপারহিরো 🕷️🎀", subtitle: "সাদাকালো ফ্রেমে আমাদের পাগলামি, ফিতে-পরা স্পাইডার-ডুয়ো!",
+    secretNote: "“এই পাগলামিগুলোই তো আমাদের সবচেয়ে প্রিয় স্মৃতি। যে রূপেই থাকো, আমার চোখে তুমি সবসময় আমার সবকিছু, বউ জান। 🥰”" },
+  { id: 2, fileName: "", category: "couple", featured: true,
+    title: "গাছের ছায়ায় পাশাপাশি আমরা 🌳💞", subtitle: "সবুজ পাতার ফাঁকে নীল আকাশ আর তোমার পাশে আমি",
+    secretNote: "“গাছের ছায়ায় তোমার এত কাছে বসে সেলফি তোলার এই মুহূর্তটা আমার ভীষণ প্রিয়। তোমার পাশে থাকলে সময় যেন থেমে যায়, বউ জান।”" },
+  { id: 3, fileName: "", category: "couple", featured: false,
+    title: "লেকের ধারে সকালের হাঁটা 🌿💗", subtitle: "শান্ত জলের পাশে তোমার ওই মিষ্টি হাসি",
+    secretNote: "“লেকের পাড়ে তোমার কাঁধে হাত রেখে দাঁড়ানো সেই সকালটা আমার মনে গেঁথে আছে। তোমার হাসিটাই আমার সবচেয়ে সুন্দর সকাল।”" },
+  { id: 4, fileName: "", category: "solo", featured: false,
+    title: "লুকোচুরির ফাঁকে মায়াবী চাহনি 🙈💚", subtitle: "হাতের আড়াল থেকে উঁকি দেওয়া দুটি দুষ্টু-মিষ্টি চোখ",
+    secretNote: "“হাতের আড়াল থেকে তাকিয়ে থাকা তোমার এই দুষ্টু-মিষ্টি চাহনিটা আমার বুকের ভেতর ঝড় তোলে। I LOVE YOU 🥰”" },
+  { id: 5, fileName: "", category: "couple", featured: true,
+    title: "সাদা অ্যাপ্রনে আমরা দুজন 🤍🎓", subtitle: "রোদ ঝলমলে দিনে তোমার কাঁধে আমার হাত, সবচেয়ে নিরাপদ ঠিকানা",
+    secretNote: "“তুমি আমার পাশে দাঁড়ালে মনে হয় পৃথিবীর সব ভার হালকা হয়ে গেছে। এভাবেই সারাজীবন তোমার পাশে থাকতে চাই।”" },
+  { id: 6, fileName: "", category: "hands", featured: false,
+    title: "হাতে হাত রেখে পথচলা 🤝💚", subtitle: "সবুজ পোশাকের পাশে আঙুলে আঙুল জড়ানো",
+    secretNote: "“তোমার হাতটা ধরলে মনে হয়, আর কিছুরই দরকার নেই। এই হাত আমি কোনোদিন ছাড়তে চাই না।”" },
+  { id: 7, fileName: "", category: "couple", featured: false,
+    title: "রোদেলা দিনে এক চিলতে বিশ্রাম ☀️😊", subtitle: "সাদা অ্যাপ্রন, ইটের বেঞ্চ আর তোমার ঝলমলে হাসি",
+    secretNote: "“ব্যস্ততার ভিড়েও তোমার পাশে একটু বসতে পারলেই আমার দিনটা সার্থক হয়ে যায়। তোমার এই হাসিটা আমার সব ক্লান্তি ভুলিয়ে দেয়।”" },
+  { id: 8, fileName: "", category: "hands", featured: true,
+    title: "ফুলের গজরা আর হাতে হাত 🌹🤍", subtitle: "গোলাপ আর বেলিফুলের ঘ্রাণে জড়ানো আমাদের হাত",
+    secretNote: "“ফুলের গজরা পরা তোমার হাতটা ধরে হাঁটার সেই বিকেলটা আমার জীবনের সবচেয়ে সুগন্ধি স্মৃতি।”" },
+  { id: 9, fileName: "", category: "solo", featured: true,
+    title: "আকাশি সাজে আমার রানী 🩵🌿", subtitle: "গোলাপি ব্যাগ হাতে সবুজের মাঝে তোমার স্নিগ্ধ হাসি",
+    secretNote: "“আকাশি পোশাকে আর গোলাপি ব্যাগ হাতে তোমাকে এত স্নিগ্ধ লাগছিল যে আমি চোখ ফেরাতেই পারছিলাম না!”" },
+  { id: 10, fileName: "", category: "solo", featured: false, hero: true,
+    title: "মেজেন্টা ওড়নায় স্নিগ্ধ হাসি 🌸💜", subtitle: "সবুজ কামিজ, রঙিন চুড়ি আর তোমার মায়াবী মুখ",
+    secretNote: "“রঙিন চুড়ি আর এই মিষ্টি হাসিতে তুমি যেন উৎসবের সকালের মতো ঝলমলে, বউ জান!”" },
+  { id: 11, fileName: "", category: "couple", featured: false,
+    title: "আলো ঝলমলে সন্ধ্যায় দুজন ✨🖤", subtitle: "মিটমিটে আলোর পাশে পাশাপাশি দাঁড়ানো আমরা",
+    secretNote: "“যেখানেই যাই, তোমার পাশে দাঁড়ালেই সব জায়গা আমার কাছে সুন্দর হয়ে যায়।”" },
+  { id: 12, fileName: "", category: "solo", featured: false,
+    title: "বাঁশবাগানের আলোয় আনমনা তুমি 🎋❤️", subtitle: "মেরুন পোশাকে রাতের আলোয় তোমার মায়াবী চাহনি",
+    secretNote: "“আনমনা হয়ে তাকিয়ে থাকা তোমার এই ছবিটা যেন এক জীবন্ত কবিতা।”" }
+];
+MEM.forEach((m) => { m.blob = null; m.url = null; });
+
+/* =====================================================================
+   DATE LOGIC: countdown, age, names
+   ===================================================================== */
+function getBirthdayTarget(now) {
+  const y = now.getFullYear();
+  let t = new Date(y, CONFIG.dob.m - 1, CONFIG.dob.d, 0, 0, 0);
+  const endOfDay = new Date(y, CONFIG.dob.m - 1, CONFIG.dob.d + 1, 0, 0, 0);
+  if (now >= endOfDay) t = new Date(y + 1, CONFIG.dob.m - 1, CONFIG.dob.d, 0, 0, 0);
+  return t;
+}
+function isBirthdayToday(now) { return now.getMonth() === CONFIG.dob.m - 1 && now.getDate() === CONFIG.dob.d; }
+const TURNING_AGE = getBirthdayTarget(new Date()).getFullYear() - CONFIG.dob.y;
+
+function applyNames() {
+  document.title = "Happy Birthday " + CONFIG.fullName + " 🥰 • 02 December";
+  document.querySelectorAll('.js-full').forEach((e) => { e.textContent = CONFIG.fullName; });
+  document.querySelectorAll('.js-first').forEach((e) => { e.textContent = CONFIG.firstName; });
+  document.querySelectorAll('.js-first-up').forEach((e) => { e.textContent = CONFIG.firstName.toUpperCase(); });
+  document.querySelectorAll('.js-bn').forEach((e) => { e.textContent = CONFIG.firstNameBn; });
+  document.querySelectorAll('.js-agebn').forEach((e) => { e.textContent = toBn(TURNING_AGE); });
+}
+
+function tickCountdown() {
+  const now = new Date();
+  const target = getBirthdayTarget(now);
+  const today = isBirthdayToday(now);
+  const rem = today ? 0 : Math.max(0, target - now);
+  $('cdDays').textContent = String(Math.floor(rem / 86400000)).padStart(2, '0');
+  $('cdHours').textContent = String(Math.floor((rem / 3600000) % 24)).padStart(2, '0');
+  $('cdMins').textContent = String(Math.floor((rem / 60000) % 60)).padStart(2, '0');
+  $('cdSecs').textContent = String(Math.floor((rem / 1000) % 60)).padStart(2, '0');
+  $('cdFootnote').textContent = today
+    ? "🎂 আজ " + CONFIG.firstNameBn + "র " + toBn(TURNING_AGE) + "তম জন্মদিন! 🎂"
+    : "🎂 " + toBn(target.getDate()) + " ডিসেম্বর " + toBn(target.getFullYear()) + ", রাত ১২:০০ — " + CONFIG.firstNameBn + "র " + toBn(TURNING_AGE) + "তম জন্মদিন 🎂";
+  $('todayBanner').hidden = !today;
+}
+
+function tickAge() {
+  const now = new Date();
+  const dob = new Date(CONFIG.dob.y, CONFIG.dob.m - 1, CONFIG.dob.d);
+  let y = now.getFullYear() - CONFIG.dob.y;
+  let m = now.getMonth() + 1 - CONFIG.dob.m;
+  let d = now.getDate() - CONFIG.dob.d;
+  if (d < 0) { m--; d += new Date(now.getFullYear(), now.getMonth(), 0).getDate(); }
+  if (m < 0) { y--; m += 12; }
+  $('ageY').textContent = y;
+  $('ageM').textContent = m;
+  $('ageD').textContent = d;
+  $('ageH').textContent = Math.floor((now - dob) / 3600000).toLocaleString('en-US');
+}
+
+/* =====================================================================
+   STAGES + PIN
+   ===================================================================== */
+let enteredPin = "";
+function showStage(which) {
+  $('stage1Countdown').className = 'stage-screen' + (which === 1 ? ' stage-active' : '');
+  $('stage2Lock').className = 'stage-screen' + (which === 2 ? ' stage-active' : '');
+  $('stage3Main').className = 'stage-screen' + (which === 3 ? ' stage-main-active' : '');
+  window.scrollTo(0, 0);
+}
+function goToStage1() { showStage(1); }
+function goToStage2Lock() { enteredPin = ""; updatePinDots(); $('pinMsg').textContent = ""; showStage(2); }
+function unlockSurprise() {
+  showStage(3);
+  startMusic();
+  burstConfettiAndHearts(70, true);
+  tickAge();
+}
+function updatePinDots() {
+  document.querySelectorAll('#pinDots .pin-dot-item').forEach((el, i) => el.classList.toggle('filled', i < enteredPin.length));
+}
+function pressPinDigit(d) {
+  if (enteredPin.length >= 4) return;
+  enteredPin += d;
+  updatePinDots();
+  if (enteredPin.length === 4) {
+    setTimeout(() => {
+      if (enteredPin === CONFIG.pin) {
+        $('pinMsg').textContent = "";
+        unlockSurprise();
+      } else {
+        const bar = $('pinDots');
+        bar.classList.remove('shake'); void bar.offsetWidth; bar.classList.add('shake');
+        $('pinMsg').textContent = "আবার চেষ্টা করো 💕 (হিন্ট: জন্মদিনের দিন + মাস)";
+        enteredPin = "";
+        setTimeout(updatePinDots, 350);
+      }
+    }, 180);
+  }
+}
+function clearPinDigits() { enteredPin = ""; updatePinDots(); $('pinMsg').textContent = ""; }
+function backPinDigit() { enteredPin = enteredPin.slice(0, -1); updatePinDots(); }
+document.addEventListener('keydown', (e) => {
+  if ($('stage2Lock').classList.contains('stage-active')) {
+    if (/^[0-9]$/.test(e.key)) pressPinDigit(e.key);
+    else if (e.key === 'Backspace') backPinDigit();
+  }
+  if (e.key === 'Escape') { closeLightboxModal(e, true); closePhotoVaultModal(); }
+  if ($('lightboxModal').classList.contains('open')) {
+    if (e.key === 'ArrowRight') stepLightbox(1);
+    if (e.key === 'ArrowLeft') stepLightbox(-1);
+  }
+});
+
+/* =====================================================================
+   PHOTO STORAGE (IndexedDB) + IMAGE PROCESSING
+   ===================================================================== */
+const DB_NAME = 'tanisha_birthday_v2', STORE = 'photos';
+function idbOpen() {
+  return new Promise((resolve, reject) => {
+    if (!window.indexedDB) return reject(new Error('no idb'));
+    const r = indexedDB.open(DB_NAME, 1);
+    r.onupgradeneeded = () => r.result.createObjectStore(STORE);
+    r.onsuccess = () => resolve(r.result);
+    r.onerror = () => reject(r.error);
+  });
+}
+async function idbPut(id, blob) {
+  try {
+    const db = await idbOpen();
+    await new Promise((res, rej) => {
+      const tx = db.transaction(STORE, 'readwrite');
+      tx.objectStore(STORE).put(blob, id);
+      tx.oncomplete = res; tx.onerror = () => rej(tx.error);
+    });
+  } catch (e) { /* storage unavailable: photos still work for this visit */ }
+}
+async function idbGetAll() {
+  const out = {};
+  try {
+    const db = await idbOpen();
+    await new Promise((res, rej) => {
+      const tx = db.transaction(STORE, 'readonly');
+      const req = tx.objectStore(STORE).openCursor();
+      req.onsuccess = () => {
+        const c = req.result;
+        if (c) { out[c.key] = c.value; c.continue(); } else res();
+      };
+      req.onerror = () => rej(req.error);
+    });
+  } catch (e) {}
+  return out;
+}
+
+function dataUrlToBlob(u) {
+  const parts = u.split(',');
+  const mime = (parts[0].match(/:(.*?);/) || [, 'image/jpeg'])[1];
+  const bin = atob(parts[1]);
+  const arr = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+  return new Blob([arr], { type: mime });
+}
+function blobToDataUrl(b) {
+  return new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(b); });
+}
+
+/* Resize to max 1280px and optionally rotate by 90° steps. Returns a JPEG Blob. */
+function toJpegBlob(source, deg) {
+  return new Promise((resolve, reject) => {
+    const url = URL.createObjectURL(source);
+    const img = new Image();
+    img.onload = () => {
+      const MAX = 1280;
+      let w = img.naturalWidth, h = img.naturalHeight;
+      const k = Math.min(1, MAX / Math.max(w, h));
+      w = Math.round(w * k); h = Math.round(h * k);
+      const rot = (((deg || 0) % 360) + 360) % 360;
+      const swap = rot === 90 || rot === 270;
+      const c = document.createElement('canvas');
+      c.width = swap ? h : w; c.height = swap ? w : h;
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#140208'; ctx.fillRect(0, 0, c.width, c.height);
+      ctx.translate(c.width / 2, c.height / 2);
+      ctx.rotate(rot * Math.PI / 180);
+      ctx.drawImage(img, -w / 2, -h / 2, w, h);
+      c.toBlob((b) => { URL.revokeObjectURL(url); b ? resolve(b) : reject(new Error('blob')); }, 'image/jpeg', 0.86);
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('load')); };
+    img.src = url;
+  });
+}
+
+async function setPhoto(idx, blob, persist = true) {
+  const m = MEM[idx];
+  if (m.url) URL.revokeObjectURL(m.url);
+  m.blob = blob;
+  m.url = URL.createObjectURL(blob);
+  if (persist) await idbPut(m.id, blob);
+}
+const loadedCount = () => MEM.filter((m) => m.url).length;
+
+/* =====================================================================
+   RENDERING
+   ===================================================================== */
+function photoHTML(m) {
+  if (m.url) {
+    return '<div class="pframe"><div class="pbg" style="background-image:url(\'' + m.url + '\')"></div><img src="' + m.url + '" alt="' + m.title + '" loading="lazy"></div>';
+  }
+  return '<div class="pholder" data-pick="' + m.id + '"><span class="ph-ic">📷</span><span>ছবি #' + toBn(m.id) + ' যোগ করতে ট্যাপ করো</span></div>';
+}
+
+function renderHeroAvatar() {
+  const pick = MEM.find((m) => m.hero && m.url) || MEM.find((m) => m.category === 'solo' && m.url) || MEM.find((m) => m.url);
+  const inner = document.querySelector('#heroAvatar .hero-avatar-inner');
+  inner.innerHTML = pick ? '<img src="' + pick.url + '" alt="' + CONFIG.firstName + '">' : '🥰';
+}
+
+/* --- 3D reel --- */
+let reelIdx = 0, reelNodes = [], reelItems = [], reelTimer = null;
+function renderReel() {
+  const stage = $('reelStage');
+  reelItems = MEM.filter((m) => m.url);
+  stage.innerHTML = '';
+  reelNodes = [];
+  if (!reelItems.length) {
+    stage.innerHTML = '<div class="reel-item" style="transform:none;"><div class="pholder" data-pick="' + MEM.find((m) => !m.url).id + '"><span class="ph-ic">📷</span><span>ছবি যোগ করলে এখানে 3D রিল চলবে</span></div></div>';
+    $('reelCount').textContent = '0 / 0';
+    return;
+  }
+  reelItems.forEach((m, i) => {
+    const el = document.createElement('div');
+    el.className = 'reel-item';
+    el.innerHTML = photoHTML(m) + '<div class="reel-cap">' + m.title + '</div>';
+    el.addEventListener('click', () => {
+      if (i === reelIdx) openLightboxAt(MEM.indexOf(m)); else { reelIdx = i; layoutReel(); }
+    });
+    stage.appendChild(el);
+    reelNodes.push(el);
+  });
+  if (reelIdx >= reelItems.length) reelIdx = 0;
+  layoutReel();
+}
+function layoutReel() {
+  const n = reelNodes.length;
+  reelNodes.forEach((el, i) => {
+    let d = i - reelIdx;
+    if (d > n / 2) d -= n;
+    if (d < -n / 2) d += n;
+    const a = Math.abs(d);
+    if (a > 2) {
+      el.style.opacity = 0; el.style.pointerEvents = 'none';
+      el.style.transform = 'translateX(' + (d * 60) + '%) scale(.6)';
+      return;
+    }
+    el.style.opacity = a === 0 ? 1 : (0.78 - (a - 1) * 0.28);
+    el.style.pointerEvents = 'auto';
+    el.style.zIndex = 10 - a;
+    el.style.filter = a === 0 ? 'none' : 'brightness(.62)';
+    el.style.transform = 'translateX(' + (d * 62) + '%) translateZ(' + (-a * 140) + 'px) rotateY(' + (-d * 34) + 'deg) scale(' + (1 - a * 0.07) + ')';
+  });
+  $('reelCount').textContent = n ? (reelIdx + 1) + ' / ' + n : '0 / 0';
+}
+function reelStep(dir) {
+  const n = reelNodes.length;
+  if (!n) return;
+  reelIdx = (reelIdx + dir + n) % n;
+  layoutReel();
+  restartReelTimer();
+}
+function restartReelTimer() {
+  clearInterval(reelTimer);
+  reelTimer = setInterval(() => { if (reelNodes.length > 1 && !document.hidden) { reelIdx = (reelIdx + 1) % reelNodes.length; layoutReel(); } }, 3800);
+}
+(function bindReelSwipe() {
+  const stage = $('reelStage');
+  let sx = null;
+  stage.addEventListener('pointerdown', (e) => { sx = e.clientX; });
+  stage.addEventListener('pointerup', (e) => {
+    if (sx === null) return;
+    const dx = e.clientX - sx; sx = null;
+    if (Math.abs(dx) > 45) reelStep(dx < 0 ? 1 : -1);
+  });
+  stage.addEventListener('pointercancel', () => { sx = null; });
+})();
+
+/* --- flip polaroids --- */
+function renderPolaroids() {
+  const holder = $('featuredPolaroidsContainer');
+  holder.innerHTML = '';
+  MEM.filter((m) => m.featured).slice(0, 4).forEach((m) => {
+    const card = document.createElement('div');
+    card.className = 'polaroid-flip-3d';
+    card.onclick = () => card.classList.toggle('flipped');
+    card.innerHTML =
+      '<div class="polaroid-flip-inner">' +
+        '<div class="polaroid-side polaroid-front">' +
+          '<div class="polaroid-img-holder">' + photoHTML(m) + '<span class="flip-hint-tag">Tap to Flip ↻</span></div>' +
+          '<div style="padding-top:10px;"><h4 style="color:var(--gold-light);font-size:15.5px;font-weight:700;">' + m.title + '</h4>' +
+          '<p style="font-size:12.5px;color:var(--rose-soft);margin-top:3px;">পেছনের গোপন নোট দেখো 💖</p></div>' +
+        '</div>' +
+        '<div class="polaroid-side polaroid-back">' +
+          '<div style="font-size:36px;margin-bottom:10px;">🥰💖</div>' +
+          '<h4 style="color:var(--gold-light);font-size:19px;margin-bottom:12px;">আমার প্রিয় ' + CONFIG.firstNameBn + '</h4>' +
+          '<p style="font-family:\'Tiro Bangla\',\'Hind Siliguri\',serif;font-size:15px;line-height:1.85;color:var(--cream);">' + m.secretNote + '</p>' +
+          '<span style="margin-top:16px;font-size:11px;color:var(--gold);text-transform:uppercase;letter-spacing:1.5px;">Tap to Flip Back ↻</span>' +
+        '</div>' +
+      '</div>';
+    holder.appendChild(card);
+  });
+}
+
+/* --- gallery --- */
+let currentFilter = 'all';
+function renderGallery() {
+  const grid = $('all10MemoriesGrid');
+  grid.innerHTML = '';
+  MEM.forEach((m, idx) => {
+    if (currentFilter !== 'all' && m.category !== currentFilter) return;
+    const card = document.createElement('div');
+    card.className = 'gallery-photo-card';
+    card.onclick = () => { if (m.url) openLightboxAt(idx); };
+    card.innerHTML =
+      '<div class="gallery-img-frame"><span class="photo-badge-num">Memory #' + (idx + 1) + '</span>' + photoHTML(m) + '</div>' +
+      '<div class="photo-caption-area"><div class="photo-caption-title">' + m.title + '</div><div class="photo-caption-sub">' + m.subtitle + '</div></div>';
+    grid.appendChild(card);
+  });
+}
+function filterMemories(cat, btn) {
+  currentFilter = cat;
+  document.querySelectorAll('.filter-tab').forEach((b) => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  renderGallery();
+}
+
+function renderVault() {
+  const t = $('vaultThumbs');
+  if (!t) return;
+  t.innerHTML = '';
+  MEM.forEach((m) => {
+    const d = document.createElement('div');
+    d.className = 'vault-thumb' + (m.url ? ' ok' : '');
+    d.title = m.fileName;
+    d.innerHTML = (m.url ? '<img src="' + m.url + '" alt="">' : '') + (m.url ? '' : toBn(m.id));
+    d.onclick = () => pickSlot(m.id);
+    t.appendChild(d);
+  });
+  $('vaultStatusMsg').textContent = toBn(loadedCount()) + '/' + toBn(MEM.length) + 'টি ছবি যোগ হয়েছে' + (loadedCount() === MEM.length ? ' ✅' : '');
+}
+
+function renderPhotos() {
+  renderHeroAvatar();
+  renderReel();
+  renderPolaroids();
+  renderGallery();
+  renderVault();
+  const banner = $('setupBanner');
+  if (banner && $('openVaultBtn')) banner.hidden = !(EDIT && loadedCount() < MEM.length);
+}
+
+/* =====================================================================
+   FILE HANDLING
+   ===================================================================== */
+function toast(msg) {
+  const t = $('toast');
+  t.textContent = msg; t.classList.add('show');
+  clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('show'), 2800);
+}
+
+async function handleFiles(fileList) {
+  const files = Array.from(fileList || []).filter((f) => (f.type || '').startsWith('image/') || /\.(jpe?g|png|webp|gif|bmp)$/i.test(f.name));
+  if (!files.length) { toast('কোনো ছবি পাওয়া যায়নি'); return; }
+  const used = new Set(), plan = [], rest = [];
+  files.forEach((f) => {
+    const i = MEM.findIndex((m, k) => !used.has(k) && m.fileName.toLowerCase() === f.name.toLowerCase());
+    if (i > -1) { used.add(i); plan.push([i, f]); } else rest.push(f);
+  });
+  const free = MEM.map((m, k) => k).filter((k) => !used.has(k));
+  free.sort((a, b) => ((MEM[a].url ? 1 : 0) - (MEM[b].url ? 1 : 0)) || (a - b));
+  rest.forEach((f) => { const k = free.shift(); if (k !== undefined) { used.add(k); plan.push([k, f]); } });
+
+  let done = 0, failed = 0;
+  for (const pair of plan) {
+    $('vaultStatusMsg').textContent = '⏳ প্রসেস হচ্ছে... ' + toBn(done + 1) + '/' + toBn(plan.length);
+    try { await setPhoto(pair[0], await toJpegBlob(pair[1], 0)); } catch (e) { failed++; }
+    done++;
+  }
+  renderPhotos();
+  burstConfettiAndHearts(60, true);
+  toast(failed ? ('✅ ' + toBn(done - failed) + 'টি যোগ হয়েছে, ' + toBn(failed) + 'টি পড়া যায়নি') : '✅ ' + toBn(done) + 'টি ছবি বসে গেছে!');
+}
+
+let pickTarget = null;
+function pickSlot(id) { pickTarget = id; $('slotFileInput').click(); }
+$('slotFileInput').addEventListener('change', async (e) => {
+  const f = e.target.files && e.target.files[0];
+  e.target.value = '';
+  if (!f || pickTarget === null) return;
+  const idx = MEM.findIndex((m) => m.id === pickTarget);
+  try {
+    await setPhoto(idx, await toJpegBlob(f, 0));
+    renderPhotos();
+    if ($('lightboxModal').classList.contains('open')) syncLightbox();
+    toast('✅ ছবি #' + toBn(pickTarget) + ' বদলে গেছে');
+  } catch (err) { toast('ছবিটি পড়া যায়নি, অন্য ছবি চেষ্টা করো'); }
+});
+/* tap on an empty photo slot opens the picker (runs before card click handlers) */
+document.addEventListener('click', (e) => {
+  const p = e.target.closest && e.target.closest('[data-pick]');
+  if (p) { e.stopPropagation(); pickSlot(Number(p.dataset.pick)); }
+}, true);
+
+/* =====================================================================
+   LIGHTBOX
+   ===================================================================== */
+let lbIdx = 0;
+function openLightboxAt(i) { lbIdx = i; syncLightbox(); $('lightboxModal').classList.add('open'); }
+function syncLightbox() {
+  const m = MEM[lbIdx];
+  $('lightboxImageNode').src = m.url || '';
+  $('lightboxImageNode').alt = m.title;
+  $('lightboxTitleNode').textContent = m.title;
+  $('lightboxNoteNode').textContent = m.secretNote;
+}
+function stepLightbox(dir, e) {
+  if (e && e.stopPropagation) e.stopPropagation();
+  const n = MEM.length;
+  for (let s = 0; s < n; s++) {
+    lbIdx = (lbIdx + dir + n) % n;
+    if (MEM[lbIdx].url) break;
+  }
+  syncLightbox();
+}
+async function rotateCurrent(deg, e) {
+  if (e) e.stopPropagation();
+  const m = MEM[lbIdx];
+  if (!m.blob) return;
+  try {
+    await setPhoto(lbIdx, await toJpegBlob(m.blob, deg));
+    syncLightbox();
+    renderPhotos();
+  } catch (err) { toast('ঘোরানো গেল না'); }
+}
+function replaceCurrent(e) { if (e) e.stopPropagation(); pickSlot(MEM[lbIdx].id); }
+function closeLightboxModal(e, force) {
+  if (force || (e && e.target && e.target.id === 'lightboxModal')) $('lightboxModal').classList.remove('open');
+}
+
+/* =====================================================================
+   PHOTO VAULT + FINAL FILE EXPORT
+   ===================================================================== */
+function openPhotoVaultModal() { const m = $('photoVaultModal'); if (!m) return; renderVault(); m.classList.add('open'); }
+function closePhotoVaultModal() { const m = $('photoVaultModal'); if (m) m.classList.remove('open'); }
+
+async function downloadFinalWebsite() {
+  const count = loadedCount();
+  if (!count) { toast('আগে অন্তত কিছু ছবি যোগ করো 📸'); return; }
+  if (count < MEM.length && !confirm('মাত্র ' + count + 'টি ছবি যোগ হয়েছে। তবুও ডাউনলোড করবে?')) return;
+  $('vaultStatusMsg').textContent = '⏳ ফাইল তৈরি হচ্ছে...';
+  try {
+    const data = {};
+    for (const m of MEM) if (m.blob) data[m.id] = await blobToDataUrl(m.blob);
+
+    const c = document.documentElement.cloneNode(true);
+    ['openVaultBtn', 'photoVaultModal', 'setupBanner'].forEach((id) => { const n = c.querySelector('#' + id); if (n) n.remove(); });
+
+    const q = (id) => c.querySelector('#' + id);
+    q('stage1Countdown').className = 'stage-screen stage-active';
+    q('stage2Lock').className = 'stage-screen';
+    q('stage3Main').className = 'stage-screen';
+    ['featuredPolaroidsContainer', 'all10MemoriesGrid', 'reelStage', 'typewriterTextOutput', 'jarPop'].forEach((id) => { q(id).innerHTML = ''; });
+    q('heroAvatar').querySelector('.hero-avatar-inner').innerHTML = '🥰';
+    q('lightboxModal').classList.remove('open');
+    c.querySelectorAll('.pin-dot-item').forEach((n) => n.classList.remove('filled'));
+    q('pinMsg').textContent = ''; q('toast').classList.remove('show');
+    const hiddenInit = { waxEnvelopeBox: false, parchmentLetterBox: true, candleFlameNode: false, candleSmokeNode: true, blowCandleButton: false, wishBlessingBanner: true, jarPop: true, instantLetterBtn: false, lbRotL: true, lbRotR: true, lbReplace: true };
+    Object.keys(hiddenInit).forEach((id) => {
+      const n = q(id); if (!n) return;
+      if (hiddenInit[id]) n.setAttribute('hidden', ''); else n.removeAttribute('hidden');
+    });
+    c.querySelectorAll('.filter-tab').forEach((b, i) => b.classList.toggle('active', i === 0));
+    const emb = q('embeddedPhotos');
+    emb.textContent = 'window.__EMBEDDED_PHOTOS__ = ' + JSON.stringify(data).replace(/</g, '\\u003c') + ';';
+
+    const html = '<!DOCTYPE html>\n' + c.outerHTML;
+    const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'TANISHA_AFRIDA_PRIONTY_Birthday_Surprise.html';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    renderVault();
+    toast('📥 ফাইল ডাউনলোড হচ্ছে (' + (blob.size / 1048576).toFixed(1) + ' MB)');
+  } catch (err) {
+    renderVault();
+    toast('ডাউনলোডে সমস্যা হয়েছে, আবার চেষ্টা করো');
+  }
+}
+
+/* =====================================================================
+   LOVE LETTER (typewriter)
+   ===================================================================== */
+function buildLetter() {
+  const bn = CONFIG.firstNameBn, age = toBn(TURNING_AGE);
+  return 'প্রিয় ' + bn + ' (বউ জান) 🥰,\n\n' +
+    '২ ডিসেম্বর—এই দিনটির জন্য আমি পুরোটা বছর অধীর আগ্রহে অপেক্ষা করে থাকি। আজ আমার কলিজার টুকরো ' + bn + 'র ' + age + 'তম জন্মদিন! জন্মদিনের এই পবিত্র ক্ষণে তোমাকে জানাই আমার হৃদয়ের অন্তস্থল থেকে অফুরন্ত ভালোবাসা, আদর এবং শুভেচ্ছা।\n\n' +
+    'তুমি আমার জীবনে আসার পর থেকে আমার প্রতিটি সাদাকালো প্রহর রঙিন হয়ে উঠেছে। গাছের ছায়ায় পাশাপাশি বসে সেলফি তোলা, ফুলের গজরা পরা তোমার হাতটা শক্ত করে ধরে রাখা, কিংবা সাদা অ্যাপ্রনে পাশাপাশি দাঁড়িয়ে হাসা—তোমার সাথে কাটানো প্রতিটি মুহূর্ত আমার জীবনের সবচেয়ে বড় সম্পদ।\n\n' +
+    'তোমার ওই মায়াবী চোখ আর ভুবনভোলানো মিষ্টি হাসিটা দেখলে আমার পৃথিবীর সমস্ত ক্লান্তি নিমিষেই হারিয়ে যায়। মহান আল্লাহর কাছে আমার একটাই প্রার্থনা—তোমার মুখের এই হাসিটা যেন সারাজীবন অমলিন থাকে এবং আমি যেন হাজারটা জন্মদিন এভাবেই তোমার হাতটা শক্ত করে ধরে উদযাপন করতে পারি।\n\n' +
+    'শুভ জন্মদিন, আমার রানী!\nI LOVE YOU ' + CONFIG.firstName.toUpperCase() + ' 🥰❤️';
+}
+let twTimer = null, twUnits = [], twPos = 0;
+function openLoveLetter() {
+  $('waxEnvelopeBox').hidden = true;
+  $('parchmentLetterBox').hidden = false;
+  burstConfettiAndHearts(45, true);
+  const text = buildLetter();
+  twUnits = (window.Intl && Intl.Segmenter)
+    ? Array.from(new Intl.Segmenter('bn', { granularity: 'grapheme' }).segment(text), (s) => s.segment)
+    : Array.from(text);
+  const out = $('typewriterTextOutput');
+  out.textContent = ''; twPos = 0;
+  clearInterval(twTimer);
+  twTimer = setInterval(() => {
+    if (twPos < twUnits.length) { out.textContent += twUnits[twPos++]; }
+    else { clearInterval(twTimer); $('instantLetterBtn').hidden = true; }
+  }, 28);
+}
+function showFullLetterNow() {
+  clearInterval(twTimer);
+  $('typewriterTextOutput').textContent = buildLetter();
+  $('instantLetterBtn').hidden = true;
+}
+
+/* =====================================================================
+   WISH JAR
+   ===================================================================== */
+const WISHES = [
+  "তোমার হাসিটা যেন সারাজীবন এভাবেই ঝলমল করে। 😊",
+  "এই বছর তোমার প্রতিটি স্বপ্ন একটু একটু করে সত্যি হোক। ✨",
+  "তুমি যেখানেই যাও, সুখ যেন তোমার পিছু পিছু যায়। 🌸",
+  "আল্লাহ তোমাকে সবসময় সুস্থ, সুন্দর আর নিরাপদ রাখুন। 🤲",
+  "তোমার পাশে থাকার সুযোগ পাওয়াটাই আমার সবচেয়ে বড় সৌভাগ্য। 💞",
+  "মন খারাপের দিনগুলোতেও যেন আমি তোমার ঠোঁটে হাসি ফেরাতে পারি। 🥹",
+  "তোমার " + toBn(TURNING_AGE) + "তম বছরটা হোক জীবনের সবচেয়ে সুন্দর অধ্যায়। 📖",
+  "তোমার স্বপ্ন, লক্ষ্য আর ইচ্ছেগুলোতে সফলতা আসুক। 🌟",
+  "আমাদের ছোট ছোট মুহূর্তগুলো যেন বড় বড় স্মৃতি হয়ে থাকে। 📸",
+  "তুমি হাসলে আমার পুরো দুনিয়াটাই সুন্দর হয়ে যায়। 🥰",
+  "তোমার জন্য আমার ভালোবাসা প্রতিদিন একটু একটু করে বাড়তেই থাকবে। 💖",
+  "শুভ জন্মদিন, " + CONFIG.firstNameBn + "! তুমিই আমার সবচেয়ে সুন্দর উপহার। 🎁"
+];
+let wishBag = [], wishPulled = 0;
+function pullWish() {
+  if (!wishBag.length) wishBag = WISHES.map((w, i) => i).sort(() => Math.random() - 0.5);
+  const w = WISHES[wishBag.pop()];
+  wishPulled++;
+  const pop = $('jarPop');
+  pop.hidden = true; void pop.offsetWidth; pop.hidden = false;
+  pop.textContent = w;
+  $('jarCount').textContent = 'তুমি ' + toBn(wishPulled) + 'টি উইশ তুলেছ 💌';
+  burstConfettiAndHearts(24, true);
+}
+
+/* =====================================================================
+   CAKE
+   ===================================================================== */
+function blowCandleNow() {
+  const fl = $('candleFlameNode');
+  if (fl.hidden) return;
+  fl.hidden = true;
+  $('candleSmokeNode').hidden = false;
+  $('blowCandleButton').hidden = true;
+  $('wishBlessingBanner').hidden = false;
+  burstConfettiAndHearts(110, true);
+}
+
+/* =====================================================================
+   BACKGROUND PARTICLES + CONFETTI
+   ===================================================================== */
+const sCanvas = $('sideBalloonCanvas'), sCtx = sCanvas.getContext('2d');
+const cCanvas = $('confettiShowerCanvas'), cCtx = cCanvas.getContext('2d');
+let edgeParticles = [], showerParticles = [];
+const sideEmojis = ['🎈', '💖', '🥰', '❤️', '✨', '💕', '🌸'];
+function syncCanvas() { sCanvas.width = cCanvas.width = window.innerWidth; sCanvas.height = cCanvas.height = window.innerHeight; }
+function spawnSide(randomY) {
+  const left = Math.random() < 0.5;
+  const xr = left ? (0.015 + Math.random() * 0.065) : (0.92 + Math.random() * 0.065);
+  return { x: xr * window.innerWidth, y: randomY ? Math.random() * window.innerHeight : window.innerHeight + 30,
+    size: 14 + Math.random() * 6, vy: 0.36 + Math.random() * 0.42, phase: Math.random() * 6.28, alpha: 0.42 + Math.random() * 0.22,
+    icon: sideEmojis[Math.floor(Math.random() * sideEmojis.length)] };
+}
+for (let i = 0; i < 12; i++) edgeParticles.push(spawnSide(true));
+function animateSide() {
+  sCtx.clearRect(0, 0, sCanvas.width, sCanvas.height);
+  edgeParticles.forEach((p, i) => {
+    p.y -= p.vy; p.phase += 0.015;
+    sCtx.save(); sCtx.globalAlpha = p.alpha; sCtx.font = Math.round(p.size) + 'px sans-serif'; sCtx.textAlign = 'center';
+    sCtx.fillText(p.icon, p.x + Math.sin(p.phase) * 4, p.y); sCtx.restore();
+    if (p.y < -30) edgeParticles[i] = spawnSide(false);
+  });
+  requestAnimationFrame(animateSide);
+}
+function burstConfettiAndHearts(amount, withHearts) {
+  const colors = ['#e8c55a', '#e31b54', '#fff3c4', '#ffb8cc', '#ff477e'];
+  const hearts = ['💖', '🥰', '❤️', '✨', '🌸'];
+  for (let i = 0; i < amount; i++) {
+    const emoji = withHearts && Math.random() < 0.42;
+    showerParticles.push({
+      x: window.innerWidth / 2 + (Math.random() - 0.5) * 240, y: window.innerHeight * 0.56,
+      vx: (Math.random() - 0.5) * 12, vy: -6 - Math.random() * 10,
+      size: emoji ? (17 + Math.random() * 10) : (6 + Math.random() * 6),
+      color: colors[Math.floor(Math.random() * colors.length)], emoji: emoji,
+      symbol: hearts[Math.floor(Math.random() * hearts.length)],
+      angle: Math.random() * 360, spin: (Math.random() - 0.5) * 10, alpha: 1
+    });
+  }
+}
+function animateShower() {
+  cCtx.clearRect(0, 0, cCanvas.width, cCanvas.height);
+  for (let i = showerParticles.length - 1; i >= 0; i--) {
+    const p = showerParticles[i];
+    p.x += p.vx; p.y += p.vy; p.vy += 0.22; p.angle += p.spin; p.alpha -= 0.008;
+    if (p.alpha <= 0 || p.y > cCanvas.height + 30) { showerParticles.splice(i, 1); continue; }
+    cCtx.save(); cCtx.globalAlpha = p.alpha; cCtx.translate(p.x, p.y);
+    if (p.emoji) { cCtx.font = Math.round(p.size) + 'px sans-serif'; cCtx.textAlign = 'center'; cCtx.fillText(p.symbol, 0, 0); }
+    else { cCtx.rotate(p.angle * Math.PI / 180); cCtx.fillStyle = p.color; cCtx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65); }
+    cCtx.restore();
+  }
+  requestAnimationFrame(animateShower);
+}
+window.addEventListener('resize', syncCanvas);
+
+/* =====================================================================
+   MUSIC BOX (Happy Birthday melody)
+   ===================================================================== */
+let audioCtx = null, playing = false, melodyTimer = null, noteIdx = 0;
+const NOTES = [261.63, 261.63, 293.66, 261.63, 349.23, 329.63, 261.63, 261.63, 293.66, 261.63, 392.00, 349.23,
+               261.63, 261.63, 523.25, 440.00, 349.23, 329.63, 293.66, 466.16, 466.16, 440.00, 349.23, 392.00, 349.23];
+function chime(freq) {
+  if (!audioCtx || !playing) return;
+  const t = audioCtx.currentTime, o = audioCtx.createOscillator(), g = audioCtx.createGain();
+  o.type = 'sine'; o.frequency.setValueAtTime(freq, t);
+  g.gain.setValueAtTime(0.001, t);
+  g.gain.exponentialRampToValueAtTime(0.055, t + 0.04);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + 0.68);
+  o.connect(g); g.connect(audioCtx.destination); o.start(t); o.stop(t + 0.72);
+}
+function startMusic() {
+  try {
+    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    if (audioCtx.state === 'suspended') audioCtx.resume();
+    playing = true; updateMusicBtn();
+    clearInterval(melodyTimer);
+    melodyTimer = setInterval(() => { if (playing) { chime(NOTES[noteIdx]); noteIdx = (noteIdx + 1) % NOTES.length; } }, 680);
+  } catch (e) {}
+}
+function toggleMelody() { if (!audioCtx) { startMusic(); return; } playing = !playing; updateMusicBtn(); }
+function updateMusicBtn() {
+  $('musicIcon').textContent = playing ? '🎵' : '🔇';
+  $('musicLabel').textContent = playing ? 'Melody On' : 'Muted';
+}
+
+/* =====================================================================
+   INIT
+   ===================================================================== */
+async function init() {
+  applyNames();
+  if (EDIT) { ['openVaultBtn', 'lbRotL', 'lbRotR', 'lbReplace'].forEach((id) => { const n = $(id); if (n) n.hidden = false; }); }
+  tickCountdown(); setInterval(tickCountdown, 1000);
+  tickAge(); setInterval(tickAge, 60000);
+  syncCanvas(); animateSide(); animateShower();
+  renderPhotos();
+
+  // 0) photos stored as separate files next to this page (photos/1.jpg ...)
+  const files = window.__PHOTO_FILES__;
+  if (files) {
+    await Promise.all(MEM.map(async (m, i) => {
+      if (!files[m.id]) return;
+      try {
+        const r = await fetch(files[m.id]);
+        if (!r.ok) throw new Error('fetch');
+        await setPhoto(i, await r.blob(), false);
+      } catch (e) { m.url = files[m.id]; }
+    }));
+  }
+  // 1) photos baked into the final file
+  const emb = window.__EMBEDDED_PHOTOS__;
+  if (emb) {
+    MEM.forEach((m, i) => { if (emb[m.id]) { try { setPhoto(i, dataUrlToBlob(emb[m.id]), false); } catch (e) {} } });
+  }
+  // 2) photos saved earlier in this browser
+  const saved = await idbGetAll();
+  for (let i = 0; i < MEM.length; i++) {
+    if (!MEM[i].url && saved[MEM[i].id]) await setPhoto(i, saved[MEM[i].id], false);
+  }
+  renderPhotos();
+  restartReelTimer();
+  if (isBirthdayToday(new Date())) setTimeout(() => burstConfettiAndHearts(90, true), 600);
+}
+init();
+</script>
+</body>
+</html>
